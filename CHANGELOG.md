@@ -1,3 +1,7 @@
+## 11.1.3
+
+- Angular: Isolate forwarded story args from component mutations - [#38051](https://github.com/storybookjs/storybook/pull/38051), thanks @stan270!
+
 ## 11.1.2
 
 - Addon A11y: Wait for animations before running automatic checks - [#38510](https://github.com/storybookjs/storybook/pull/38510), thanks @Shigeyuki-fukuda!
